@@ -1,6 +1,6 @@
 # ghbcompany.github.io
 
-ghbcompany 가 Google Play 에 올리는 앱(스티커 메이커·터치패드·삐삐)의 공개 문서를 GitHub Pages 로 게시한다. 앱마다 경로를 나눠 개인정보 처리방침과 계정·데이터 삭제 안내를 두고, Play 콘솔 등록정보에는 이 주소를 넣는다. 루트 페이지는 문서 목록이고, Play 개발자 프로필에 쓰는 그림과 입력값도 이 저장소에 둔다.
+ghbcompany 가 Google Play 에 올리는 앱(스티커 메이커·터치패드·ghb 리모컨·삐삐)의 공개 문서를 GitHub Pages 로 게시한다. 앱마다 경로를 나눠 개인정보 처리방침과 계정·데이터 삭제 안내를 두고, Play 콘솔 등록정보에는 이 주소를 넣는다. 루트 페이지는 문서 목록이고, Play 개발자 프로필에 쓰는 그림과 입력값도 이 저장소에 둔다.
 
 ## 먼저 읽을 문서
 
@@ -55,6 +55,7 @@ flowchart TD
 | `/` | 문서 목록 | https://ghbcompany.github.io/ |
 | `stickermaker/privacy/` | 스티커 메이커 개인정보 처리방침 | https://ghbcompany.github.io/stickermaker/privacy/ |
 | `touchpad/privacy/` | 터치패드 개인정보 처리방침 | https://ghbcompany.github.io/touchpad/privacy/ |
+| `ghbremote/privacy/` | ghb 리모컨 개인정보 처리방침 | https://ghbcompany.github.io/ghbremote/privacy/ |
 | `beepbeep/privacy/` | 삐삐 개인정보 처리방침 | https://ghbcompany.github.io/beepbeep/privacy/ |
 | `beepbeep/delete-account/` | 삐삐 계정·데이터 삭제 안내 | https://ghbcompany.github.io/beepbeep/delete-account/ |
 | `developer/` | Play 개발자 프로필 자료(헤더 이미지·입력값) | 저장소에서만 본다 |
